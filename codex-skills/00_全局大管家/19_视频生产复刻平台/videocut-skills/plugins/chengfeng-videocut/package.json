@@ -1,0 +1,16 @@
+{
+  "name": "chengfeng-videocut-codex-plugin",
+  "version": "0.10.11",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "check:workbench-source": "node scripts/import-workbench-skill.cjs --check",
+    "build": "bun build server.mjs --target=node --format=esm --outfile=dist/server.mjs",
+    "smoke": "node scripts/mcp-smoke-test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/ext-apps": "1.0.1",
+    "@modelcontextprotocol/sdk": "1.30.0",
+    "zod": "3.25.76"
+  }
+}

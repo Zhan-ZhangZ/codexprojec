@@ -1,0 +1,15 @@
+{
+  "counts": {
+    "agent_cards": 396,
+    "functions": 1178,
+    "tools": 544
+  },
+  "files": [
+    "tools.json",
+    "functions.json",
+    "agent_cards.json",
+    "result.schema.json"
+  ],
+  "schema_version": "1",
+  "statspai_version": "1.23.0"
+}

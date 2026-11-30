@@ -1,0 +1,83 @@
+<div align="center">
+
+<img src="https://raw.githubusercontent.com/earthtojake/text-to-cad/337ac4e3c820d37b14eff30f337f82fbf75343c6/apps/docs/public/brand/logo-texttocad-animated.svg" alt="text-to-cad" width="800">
+
+Design physical products with AI.
+
+[Website](https://www.texttocad.dev)
+
+[![cad](https://img.shields.io/pypi/v/cad?style=flat&logo=pypi&logoColor=white&label=cad)](https://pypi.org/project/cad/)
+[![Tests](https://img.shields.io/github/actions/workflow/status/earthtojake/text-to-cad/test.yml?branch=main&style=flat&logo=githubactions&logoColor=white&label=Tests)](https://github.com/earthtojake/text-to-cad/actions/workflows/test.yml?query=branch%3Amain)
+[![License: MIT](https://img.shields.io/badge/License-MIT-blue?style=flat)](LICENSE)
+
+[![Join Discord](https://img.shields.io/badge/Discord-Join-5865F2?style=flat&logo=discord&logoColor=white)](https://discord.gg/5FGB9DwJYU)
+[![Follow @earthtojake](https://img.shields.io/badge/Follow-%40earthtojake-000000?style=flat&logo=x)](https://x.com/earthtojake)
+[![Sponsor](https://img.shields.io/badge/Sponsor-%E2%9D%A4-EA4AAA?style=flat&logo=githubsponsors&logoColor=white)](https://github.com/sponsors/earthtojake)
+
+</div>
+
+# text-to-cad
+
+## 🚀 Quickstart
+
+macOS and Linux:
+
+```bash
+curl -fsSL https://texttocad.dev/install.sh | sh
+```
+
+Windows, in PowerShell:
+
+```powershell
+irm https://www.texttocad.dev/install.ps1 | iex
+```
+
+It installs uv if it is missing, then sets up text-to-cad in every agent app on
+your computer with each app's own commands (the plugin, which brings the skills
+and CAD's MCP server, or for an agent without a plugin the skills alone; Claude
+Code gets the skills, and Claude Desktop the server, for its Chat and Code tabs),
+registers the `cad` command, and moves CAD's server to the new release. Run
+it again to update everything, or click CAD's update button when it shows one; it
+lists the apps to restart.
+
+Then ask your agent for a part or an assembly: it writes the model as a Python
+script, runs it to build the model and shows it in the CAD viewer.
+
+Installing by hand, app by app, and updates: [docs/install.md](docs/install.md)
+
+## ✨ Features
+
+The text-to-cad plugin gives your agent local workflows to generate 3D models as STEP, GLB, STL or 3MF files, check them for manufacturing, draw them, and connect to 3D printing, sheet metal and CNC services. It works with any agent that supports plugins or skills.
+
+- [**Parts and assemblies**](skills/cad/SKILL.md): Models written as Python scripts with [build123d](https://github.com/gumyr/build123d) and [OpenCASCADE](https://github.com/Open-Cascade-SAS/OCCT), exported as STEP, STL, 3MF or GLB, and as [DXF profiles and flat patterns](skills/cad/references/2d-profiles-and-dxf.md) for laser and waterjet cutting, with joints and animations for mechanisms, and shown live in the CAD viewer.
+- [**Circuit boards**](skills/pcb/SKILL.md): KiCad schematics and boards, placed and routed, checked with ERC and DRC, reviewed before you order, and exported as fabrication files.
+- [**Manufacturing checks**](skills/cad/SKILL.md#can-it-be-made): Whether a part can be machined, cut and bent, molded or 3D printed, measured against the process's rules, and what to change where it cannot.
+- [**Stress checks**](skills/fea/SKILL.md): Whether a part or an assembly of bonded parts holds under its loads, solved with CalculiX: each part's peak stress, safety factor and how far it moves, drawn on the model.
+- [**Engineering drawings**](skills/engineering-drawing/SKILL.md): Dimensioned PDF sheets projected from the part's geometry: views, hidden lines, centre marks, hole callouts and a title block.
+- [**Renders**](skills/render/SKILL.md): Photoreal stills, turntables and films of a model with Blender, lit and framed in a Python script and run on the GPU, with a quick draft before each final.
+- [**Fabrication services**](skills/sendcutsend/SKILL.md): [Checks DXF and STEP files against SendCutSend's guide](skills/sendcutsend/SKILL.md) before you upload them, and [slices 3D prints](skills/print3d/SKILL.md) with OrcaSlicer and sends them to Bambu Connect or Bambu Studio.
+- [**Robotics and simulation**](skills/robot-simulation/SKILL.md): Robot and world descriptions for simulation and motion planning: URDF for ROS, SRDF for MoveIt and MJCF for MuJoCo.
+
+## 🛠️ Contributing
+
+text-to-cad is MIT-licensed and built in the open.
+
+- **Bugs and plugin requests**: [open an issue](https://github.com/earthtojake/text-to-cad/issues/new).
+  A bug report with the model script and the output of `cad doctor --check` is the
+  fastest to fix, and an agent app without a plugin gets one on request. A
+  security problem is reported privately, as [SECURITY.md](https://github.com/earthtojake/text-to-cad/blob/337ac4e3c820d37b14eff30f337f82fbf75343c6/SECURITY.md) says.
+- **Questions, ideas and what you made**: the [Discord](https://discord.gg/5FGB9DwJYU).
+  Say what the skills got wrong, too: that is what improves them.
+- **Code, skills and models**: a new skill (a fabrication service, a printer, a
+  CAD workflow) goes in `skills/`, an example model in `models/`, and fixes
+  anywhere. [CONTRIBUTING.md](https://github.com/earthtojake/text-to-cad/blob/337ac4e3c820d37b14eff30f337f82fbf75343c6/CONTRIBUTING.md) has the local setup and how to
+  test in the agent apps; an agent working in the repository starts at
+  [AGENTS.md](https://github.com/earthtojake/text-to-cad/blob/337ac4e3c820d37b14eff30f337f82fbf75343c6/AGENTS.md).
+
+By default, text-to-cad sends usage stats and crash reports, tagged with a random
+ID and never including your files, paths or prompts. The
+[privacy policy](https://www.texttocad.dev/privacy-policy) says what is sent and
+how to turn it off.
+
+
+<a href="https://trendshift.io/repositories/26559"><img src="https://trendshift.io/api/badge/repositories/26559" alt="earthtojake/text-to-cad | Trendshift" width="250" height="55"></a>

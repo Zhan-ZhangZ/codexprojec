@@ -1,0 +1,78 @@
+# ============================================================
+# 🚫 仓库洁净度防线：严格执行白名单策略
+# 核心原则：项目根目录下，只有白名单内的项会被 Git 追踪。其余（即使是未来新建的文件/文件夹）全部自动忽略！
+# 仅面向使用者的内容入库：README 与 codex-skills 技能包本体。
+# 本地开发/维护文件（.agents、scripts、tests、.github、技能仓库索引.md 等）一律不上传仓库。
+# ============================================================
+
+# 1. 忽略根目录下的所有内容
+/*
+
+# 2. 单独放行白名单（只追踪以下内容）
+!/codex-skills/
+!/.gitignore
+!/README.md
+!/技能仓库索引.md
+
+# ============================================================
+# 以下是针对 codex-skills/ 内部子文件的通用忽略规则（防止垃圾文件入库）
+# ============================================================
+
+# Byte-compiled / optimized / DLL files
+__pycache__/
+.cache/
+*.py[cod]
+*$py.class
+
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Logs
+logs/
+*.log
+
+# Environments
+.env
+.env.local
+.venv/
+env/
+venv/
+
+# Node.js
+node_modules/
+dist/
+build/
+out/
+coverage/
+# 例外：text-to-cad 技能的 CAD Viewer 预构建运行时（上游 main 分支随技能分发的
+# dist 产物，cad-viewer 技能 `npm run start` 直接服务该目录，属运行链路而非构建垃圾）
+!codex-skills/00_全局大管家/06_商业与专业领域/text-to-cad/skills/cad-viewer/scripts/viewer/dist/
+
+# Python Cache
+.mypy_cache/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+
+# IDEs
+.vscode/
+.idea/
+.cursor/
+
+# MCP Caches & Usage Metrics
+.codex-skills-cache/
+usage.json
+*.db-shm
+*.db-wal
+*.sqlite-shm
+*.sqlite-wal
+
+# MediaCrawler browser profile / runtime data
+codex-skills/00_全局大管家/05_多媒体与设计资产/MediaCrawler/browser_data/
+

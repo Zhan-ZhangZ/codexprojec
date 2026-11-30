@@ -1,0 +1,25 @@
+name: ai
+description: AI features — contract-first, evals, agents, sandbox
+members:
+  - rules/contract-first-ai
+  - rules/evals
+  - rules/sandbox-execution
+  - rules/tool-design-as-api
+  - rules/event-sourced-build-progress
+  - rules/ai-agent-supervisor
+  - rules/ai-seniority
+  - rules/ai-agent-security
+  - rules/model-routing
+  - rules/prompt-cache
+  - rules/opus-quota-fallback
+  - rules/agent-permission-discipline
+  - rules/bash-matcher-guardrails
+  - rules/loop-driven-development
+  - rules/mcp-server-hardening
+  - rules/mcp-namespace-discipline
+  - rules/prompt-cache-strategy
+  - rules/eval-mock-mode-discipline
+  - rules/mcp-error-semantics
+  - rules/skill-forge-from-api
+  - rules/portable-audit-discipline
+  - 19-mcp-authoring
