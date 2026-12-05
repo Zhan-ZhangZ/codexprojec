@@ -2476,6 +2476,40 @@
     }
   },
   {
+    "name": "nature-review-studio",
+    "description": "面向 Nature 风格的多视角论文审稿、逐条回复与修订任务表生成工具。基于 1287 份 Nature 同行评审文件蒸馏，支持 PDF/DOCX/TXT 稿件审阅、审稿意见回复和离线知识库更新，并输出同名的 DOCX 与 Markdown 双交付。",
+    "description_en": "A Nature-style multi-perspective manuscript review and point-by-point response tool distilled from 1,287 Nature peer-review files. It reviews PDF/DOCX/TXT manuscripts, drafts reviewer responses, and updates the offline knowledge base, producing synchronized DOCX and Markdown deliverables with the same base name.",
+    "category": "12_学术论文与科研图表",
+    "category_en": "12 · Academic Research & Scientific Figures",
+    "folder": "nature-review-studio",
+    "relative_path": "./00_全局大管家/12_学术论文与科研图表/nature-review-studio",
+    "aliases": [
+      "Nature 审稿",
+      "多视角审稿",
+      "审稿回复",
+      "逐条回复",
+      "论文审稿",
+      "同行评审模拟"
+    ],
+    "tags": [
+      "Nature",
+      "论文审稿",
+      "审稿意见",
+      "回复信",
+      "revision",
+      "DOCX",
+      "Markdown",
+      "科研写作",
+      "PRF"
+    ],
+    "file_index": {
+      "path": ".catalog/a5e8654a59c81955a8fbaea4031db1c4fa1db6f96d775a0ddc356c52988ff4f5.json",
+      "sha256": "a5e8654a59c81955a8fbaea4031db1c4fa1db6f96d775a0ddc356c52988ff4f5",
+      "file_count": 340,
+      "total_bytes": 10736458
+    }
+  },
+  {
     "name": "paper-search",
     "description": "轻量级学术文献双源检索引擎。原生接入 arXiv 与 PubMed 两大学术数据库，支持极速反查并提取论文的标题、作者、来源、摘要等核心元数据，并可一键渲染为结构化的 Markdown 参考列表。Leading Words: 轻量学术文献双源检索, arXiv/PubMed元数据提取, Markdown规范参考列表, 快速学术定标器",
     "description_en": "A lightweight dual-source retrieval engine for academic literature. Native access to two major academic databases, arXiv and PubMed, supports extremely fast retrieval and extraction of core metadata such as the title, author, source, and abstract of the paper, and can be rendered into a structured Markdown reference list with one click. Leading Words: lightweight dual-source retrieval of academic literature, arXiv/PubMed metadata extraction, Markdown specification reference list, fast academic scaler",
